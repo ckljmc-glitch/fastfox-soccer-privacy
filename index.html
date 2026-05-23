@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FastFox Soccer — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 32px 20px 80px; color: #1c1c1e;
+  }
+  @media (prefers-color-scheme: dark) { body { background: #111; color: #eee; } a { color: #ff8a4c; } }
+  h1 { font-size: 28px; margin: 0 0 4px; }
+  h2 { font-size: 19px; margin: 32px 0 8px; color: #f56b2b; }
+  .meta { color: #6b6b6b; font-size: 14px; margin-bottom: 20px; }
+  .lead { font-size: 17px; }
+  ul { padding-left: 22px; }
+  li { margin: 6px 0; }
+  strong { color: inherit; }
+  code { background: rgba(127,127,127,0.15); padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+  hr { border: none; border-top: 1px solid rgba(127,127,127,0.25); margin: 28px 0; }
+  a { color: #d9541f; }
+</style>
+</head>
+<body>
+<h1>FastFox Soccer — Privacy Policy</h1>
+<p class="meta">
+  <strong>Effective date:</strong> 20 May 2026<br>
+  <strong>App:</strong> FastFox Soccer (iOS)<br>
+  <strong>Developer:</strong> Jimmy Choi (sole developer / publisher)<br>
+  <strong>Contact / Data Protection Officer:</strong> <a href="mailto:ckljmc@gmail.com">ckljmc@gmail.com</a><br>
+  <strong>EU representative (GDPR Art. 27):</strong> ckljmc@gmail.com — same individual, reachable for any data-protection inquiry from EU/UK residents.
+</p>
+
+<p class="lead">FastFox Soccer is designed for families. We built it to be safe for children under 13 and compliant with the U.S. Children's Online Privacy Protection Act (COPPA), the EU/UK GDPR-K, and Apple's Kids Category guidelines.</p>
+
+<h2>Short version</h2>
+<ul>
+  <li><strong>We collect nothing.</strong> No accounts, no email, no name, no birthday.</li>
+  <li><strong>No analytics, no advertising, no third-party trackers.</strong></li>
+  <li><strong>No network calls.</strong> The app does not contact any server. Everything lives on the device.</li>
+  <li><strong>No microphone, camera, location, contacts, photos, or notifications</strong> without your explicit OS-level consent. The app currently uses none of these except optional local reminder notifications you can enable in Settings.</li>
+  <li><strong>No social features, no chat, no user-generated content shared off-device.</strong></li>
+</ul>
+
+<h2>What's stored on the device</h2>
+<p>All app state is written to a single JSON file in your device's local Application Support directory:</p>
+<ul>
+  <li>The child's nickname and age band (used only to size training drills)</li>
+  <li>Training preferences (favourite skills, growth areas, helper availability)</li>
+  <li>Completed missions and per-mission feedback (difficulty, enjoyment)</li>
+  <li>Daily touch counts (the "Touch Ladder" feature)</li>
+</ul>
+<p>Additionally, the standard iOS UserDefaults store keeps a few app preferences and the timestamp of when your 7-day free trial began. None of this is transmitted off the device.</p>
+<p>This file never leaves the device. iCloud backup may copy it as part of the standard device backup if you have iCloud Backup enabled, but Apple's iCloud Backup is end-to-end encrypted to your Apple ID — we have no access to it.</p>
+<p>You can delete every byte at any time from <strong>Settings → Reset Everything</strong> inside the app, or by deleting the app.</p>
+
+<h2>In-app purchases</h2>
+<p>Payment is handled entirely by Apple through the App Store. We never see or store your payment details. A purchase unlocks premium missions on your device; no server-side account is created.</p>
+
+<h2>Children's privacy (COPPA)</h2>
+<p>We do not knowingly collect personal information from children. The nickname and age band stored on-device are not transmitted to us or to any third party, and the app cannot transmit them — there is no network call in the code path that handles this data.</p>
+<p>The app includes a <strong>Parental Gate</strong> (a math challenge) before any settings that could affect data (Reset Everything, future external links). This satisfies Apple's Kids Category requirement that protected actions are not accidentally accessible to a young child.</p>
+
+<h2>Crash logs and diagnostics</h2>
+<p>The app does not collect or send crash logs. If your iOS device's <strong>Settings → Privacy → Analytics &amp; Improvements → Share with App Developers</strong> is enabled at the OS level, Apple may forward anonymised crash reports to us through App Store Connect. We use these only to fix crashes. No personal data is included.</p>
+
+<h2>Third-party services</h2>
+<p>None. The app has no third-party SDKs of any kind — no analytics, no ads, no attribution, no crash reporters, no remote-config. Audio uses Apple's local on-device frameworks (AVFoundation). Voice cues use Apple's local on-device text-to-speech.</p>
+<p><strong>We do not share, sell, license, or otherwise transfer any personal information about you or your child to any third party for advertising, analytics, marketing, or any other purpose.</strong> No information is shared with any third party because no information is collected in the first place.</p>
+
+<h2>California residents (CCPA / CPRA)</h2>
+<p>We do not sell or share personal information for cross-context behavioural advertising. We collect no personal information from anyone — including California residents — and therefore have no data subject to a CCPA deletion or "do not sell" request. If you have questions, email us at the address above.</p>
+
+<h2>Changes to this policy</h2>
+<p>If we change anything material we'll update the effective date above and publish the new version at the same URL. We won't retroactively reduce privacy — if a future version of the app starts collecting any data, we'll ask in-app first and update this policy before that ships.</p>
+
+<h2>Contact</h2>
+<p>Questions or concerns: <a href="mailto:ckljmc@gmail.com">ckljmc@gmail.com</a>.</p>
+</body>
+</html>
