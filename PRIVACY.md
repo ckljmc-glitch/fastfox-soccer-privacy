@@ -1,13 +1,13 @@
-# FastFox Soccer — Privacy Policy
+# First Touch Kids — Privacy Policy
 
 **Effective date:** 20 May 2026
-**App:** FastFox Soccer (iOS)
+**App:** First Touch Kids (iOS)
 **Developer:** Jimmy Choi (sole developer / publisher)
 **Contact / Data Protection Officer:** ckljmc@gmail.com
 **EU representative (GDPR Art. 27):** ckljmc@gmail.com — same individual,
    reachable for any data-protection inquiry from EU/UK residents.
 
-FastFox Soccer is designed for families. We built it to be safe for children
+First Touch Kids is designed for families. We built it to be safe for children
 under 13 and compliant with the U.S. Children's Online Privacy Protection Act
 (COPPA), the EU/UK GDPR-K, and Apple's Kids Category guidelines.
 
